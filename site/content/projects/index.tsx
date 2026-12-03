@@ -115,6 +115,25 @@ export const projects: {
   projects: Project[];
 }[] = [
   {
+    title: 'Game Development',
+    projects: [
+      {
+        description:
+          'SpaceDeck is a roguelike shoot-em-up deckbuilder. Wishlist it on Steam!',
+        image: './sdx.png',
+        link: 'https://spacedeck.muffinman.io/',
+        name: 'SpaceDeck X',
+      },
+      {
+        description:
+          'My first game. A simple shoot-em-up prototype with a twist at the end. Made in Pico-8.',
+        image: './ftf.png',
+        link: 'https://muffinman-io.itch.io/ftf',
+        name: 'FTF',
+      },
+    ],
+  },
+  {
     title: 'Creative coding',
     projects: [
       {
@@ -232,25 +251,6 @@ export const projects: {
     ],
   },
   {
-    title: 'Game Development',
-    projects: [
-      {
-        description:
-          'To be released on Steam and on an arcade cabinet. It broadens the concept I started in FTF. Combination of shoot-em-up and deck building. Made with Kaplay.',
-        image: './sdx.png',
-        link: 'https://muffinman-io.itch.io/spacedeck-x',
-        name: 'SpaceDeck X',
-      },
-      {
-        description:
-          'My first game. A simple shoot-em-up prototype with a twist at the end. Made in Pico-8.',
-        image: './ftf.png',
-        link: 'https://muffinman-io.itch.io/ftf',
-        name: 'FTF',
-      },
-    ],
-  },
-  {
     title: 'Hardware',
     projects: [
       {
@@ -265,6 +265,20 @@ export const projects: {
   {
     title: 'Libraries and tools',
     projects: [
+      {
+        description:
+          'Native lightweight color picker for macOS with focus on simplicity and UX.',
+        image: './picky.png',
+        link: 'https://github.com/Stanko/picky',
+        name: 'Picky',
+      },
+      {
+        description:
+          'Procedurally generate 3D asteroids and export them to pixel art sprite animations.',
+        image: './asteroids.png',
+        link: 'https://muffinman.io/asteroids/',
+        name: 'Asteroids',
+      },
       {
         description: 'A sane, vanilla modal using the native <dialog> element.',
         image: './nano-modal.png',
