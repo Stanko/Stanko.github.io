@@ -56,17 +56,20 @@
 }
 
 .home__title {
-  margin-bottom: 1rem;
-}
-
-.home__title--art {
   margin-top: 3rem;
-  margin-bottom: 2.25rem;
+  margin-bottom: 1rem;
 
   @include breakpoints.md {
     margin-top: 4rem;
-    margin-bottom: 2.5rem;
   }
+}
+
+.home__title:first-child {
+  margin-top: 0;
+}
+
+.home__title--spacedeck {
+  margin-bottom: 0.5rem;
 }
 
 .home__title a {

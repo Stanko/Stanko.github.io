@@ -8,6 +8,7 @@ import Header from '@site/components/header';
 import ArtCard from '@site/components/art-card';
 import Arrow from '@site/components/arrow';
 import PostCard from '@site/components/post-card';
+import SpacedeckBanner from '@site/components/spacedeck-banner';
 import CirclePatternSymbol from '@site/components/circle-pattern-symbol';
 import Img from '@brz/components/img';
 
@@ -51,6 +52,17 @@ const Index = () => {
       </Header>
 
       <main className="container home__content">
+        <h2 className="home__title home__title--spacedeck">
+          <a href="https://store.steampowered.com/app/4755570/SpaceDeck/">
+            I'm building a game
+            <Arrow />
+          </a>
+        </h2>
+
+        <p className="text-light">A roguelike shoot-em-up deckbuilder:</p>
+
+        <SpacedeckBanner />
+
         <h2 className="home__title">
           <a href="/blog/">
             Blog

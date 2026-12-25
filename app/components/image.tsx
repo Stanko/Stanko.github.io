@@ -11,6 +11,7 @@ export type ImageProps = React.HTMLAttributes<HTMLElement> & {
   outline?: boolean;
   transparent?: boolean;
   size?: 'wide' | 'full';
+  loading?: 'lazy' | 'eager';
   resize?: {
     width?: number;
     height?: number;
@@ -29,6 +30,7 @@ const Image = async ({
   outline,
   transparent,
   size,
+  loading,
   resize,
   ...props
 }: ImageProps) => {
@@ -49,7 +51,13 @@ const Image = async ({
         [`image__figure--outline`]: outline,
       })}
     >
-      <img src={`./${fileName}`} alt={alt} width={width} height={height} />
+      <img
+        src={`./${fileName}`}
+        alt={alt}
+        width={width}
+        height={height}
+        loading={loading}
+      />
       {caption && (
         <figcaption className="image__figcaption">{caption}</figcaption>
       )}
