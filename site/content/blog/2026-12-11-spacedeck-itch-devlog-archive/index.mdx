@@ -1,0 +1,511 @@
++++
+title = "<span>SpaceDeck</span> devlog archive"
+
+category = ["GameDev"]
+tags = ["gamedev", "spacedeck", "kaplay"]
+
+image = "./img/steam-key-art.png"
+intro = "SpaceDeck devlogs from itch.io, from the T-Wing update to the Steam page launch."
++++
+
+I started writing SpaceDeck devlogs on [itch.io](https://muffinman-io.itch.io/spacedeck/devlog) in January 2026. With the Steam release approaching, I decided to bring all 17 of them back to my blog, from the T-Wing update to the Steam page launch.
+
+One thing to note is that I reset the versioning after I decided to release SpaceDeck on Steam, so the newer versions on itch.io use 0.9.x instead of 1.x.
+
+**Entries:**
+
+- [v1.1.0 - T-Wing](#v110---t-wing)
+- [v1.2.0 - Behemoths and EMPs](#v120---behemoths-and-emps)
+- [v1.2.2 - Fixed Chrome fps drops](#v122---fixed-chrome-fps-drops)
+- [v1.3.0 - Asteroids, miners and new levels](#v130---asteroids-miners-and-new-levels)
+- [v1.4.0 - Better new player experience](#v140---better-new-player-experience)
+- [v1.5.0 - Unified HP, new HUD and other goodies](#v150---unified-hp-new-hud-and-other-goodies)
+- [v1.6.0 - New cards, 19 to be exact](#v160---new-cards-19-to-be-exact)
+- [v1.6.5 - Snakes on a spaceship](#v165---snakes-on-a-spaceship)
+- [v1.6.6 - Minor balance update](#v166---minor-balance-update)
+- [v1.7.0 - Inspect (de)buffs, more cards and firepower](#v170---inspect-debuffs-more-cards-and-firepower)
+- [v1.8.0 - New bosses, cards and boss scaling](#v180---new-bosses-cards-and-boss-scaling)
+- [v1.8.1 - Performance and Teasers patch](#v181---performance-and-teasers-patch)
+- [v1.9.0 - SpaceDeck X hits the arcade](#v190---spacedeck-x-hits-the-arcade)
+- [v1.9.1 - Nerfed heal cards](#v191---nerfed-heal-cards)
+- [July Devlog - upgrades, backgrounds, and more](#july-devlog---upgrades-backgrounds-and-more)
+- [Preparing for the Steam page release](#preparing-for-the-steam-page-release)
+- [Steam Page is live!](#steam-page-is-live)
+
+## v1.1.0 - T-Wing
+
+_January 9, 2026_
+
+<Image
+  src="./img/devlog-1.1.png"
+  alt="T-Wing boss above the player ship"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+Let me try this this dev log thing.
+
+Version 1.1.0
+
+- New boss - T-Wing!
+- Exhaust card mechanic - certain cards will be exhausted after you play them. That means they are removed from your deck until the end of the battle. Exhausted cards will be ready for the next boss.
+- The first status card - bomb! The new boss will sneak in a bomb card in your deck. If you don't play it that turn, you are going to take some damage from it. Play it to exhaust it and remove it from your deck. After the battle is done, all bombs are removed from your deck.
+- Minor visual tweaks (mostly in the card library)
+- One minor bug fixed
+
+## v1.2.0 - Behemoths and EMPs
+
+_January 22, 2026_
+
+<Image
+  src="./img/devlog-1.2.png"
+  alt="Behemoth II boss and four card icons above the player ship"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+- **Two new bosses** - Behemoth II and SD, with new mechanics!
+- **Four new cards** - DECOYS, SILVER PLATING, ECHO, and LAST RESORT. Check them all out in the card library menu.
+- **EMP weapon** - Use “C” to trade one energy orb for an EMP pulse that clears the screen. A high-risk, high-reward weapon for chasing high scores.
+- Alpha controller support - Chrome only for now. The game is now fully playable on a controller, but movement in the shmup phase needs more tuning.
+- Various tweaks and bug fixes.
+- A major refactor under the hood - hopefully, I haven't introduced any new bugs! I had to do this to make it easier to add new content in the future.
+
+I hope you're going to like it!
+
+If you encounter any bugs, I would appreciate it if you could post them in the comments. Thank you!
+
+**Pew! Pew! Pew!**
+
+## v1.2.2 - Fixed Chrome fps drops
+
+_February 13, 2026_
+
+Minor update - changed Kaplay version, which hopefully will fix Chrome fps drops
+
+## v1.3.0 - Asteroids, miners and new levels
+
+_February 23, 2026_
+
+<Image
+  src="./img/devlog-1.3.png"
+  alt="Miner ship, red enemies, and asteroids around the player ship"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+New levels are up!
+
+Featuring a new enemy type (the miner), asteroid belts, and a revamped level generator. Early levels are now easier, but don't worry - the difficulty ramps up for a real challenge.
+
+I really hope you'll like it!
+
+**Notice regarding hi-scores:**
+
+As levels changed, it will be hard to get the same crazy high hi-scores in this version. I plan to reset the global hi-scores and move the current champions to the Hall of Fame!
+
+## v1.4.0 - Better new player experience
+
+_March 1, 2026_
+
+<Image
+  src="./img/devlog-1.4.png"
+  alt="Arrow-key controls above the player ship"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+The common feedback was that the tutorial had too much text, so behold: the new interactive tutorial! It'll take you through all the mechanics one by one.
+
+I also added a note in the main menu reminding players to use the keyboard, since many were trying to click menu items with the mouse. This message will disappear automatically after you've launched the game a few times.
+
+## v1.5.0 - Unified HP, new HUD and other goodies
+
+_March 12, 2026_
+
+<Image
+  src="./img/devlog-1.5.png"
+  alt="Health bar, score popups, a card, and HUD indicators above the player ship"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+I've got some nice updates for you!
+
+Let's start with the big one - **Unified HP**. Now both phases (shoot-em-up and deck building) share the same health points. All of the HP you lose or gain is carried over to the next phase and level. This blends the modes even more, and I think it is even more fun to play.
+
+Next one is the **new HUD**! I loved the aesthetics of the old one, but it had some big UX problems. Anyway, the HUD is completely redesigned, clearer, and you can even see your whole deck in the shmup phase - making it a bit easier to decide which card to pick up.
+
+EDIT: 1.5.1 - **WASD!** Many people asked for it, so I finally took some time and added customizable controls. Find them in the options menu. You can select arrow keys or WASD presets, or completely controls!
+
+<Image
+  src="./img/unified-health-hud.png"
+  alt="Shoot-em-up gameplay showing the redesigned right-hand HUD"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+Other updates include:
+
+- A new card - **HIT IT WITH A WRENCH** (heals 2 HP)
+- The name is now shown beneath the pickup cards, and it shows up one second before the cards fly in
+- New font rendering, resulting in crispy pixel fonts
+- **Hi-scores are reset** because it is not possible to reach those super high scores anymore. But don't worry, there is a **Hall of Fame** now!
+- Tweaks to the level generator
+- Small visual tweaks
+- **New CRT mode** - for those who want a fully retro experience, I've added more curvature and color shift
+- Bug fixes, and I hope I finally solved those pesky frame drops in Chrome
+
+It took a while, but I'm super excited about this one. I hope you'll like it!
+
+Next on the menu is adding more cards, enemies, and balancing everything. Stay tuned!
+
+## v1.6.0 - New cards, 19 to be exact
+
+_March 19, 2026_
+
+<Image
+  src="./img/devlog-1.6.png"
+  alt="New card and status effect icons above the player ship"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+Nineteen new cards! Yes, you've read it correctly, I made nineteen new cards. New mechanic, corrosion (classic damage over time), hyperspace animation and a few little tweaks here and there.
+
+We are now up to 42 cards! I have ideas for a few more, but I'm really tempted to leave it at 42 as an homage to Douglas Adams.
+
+Be sure to check them in the card library:
+
+<Image
+  src="./img/expanded-card-library.png"
+  alt="Expanded card library with Solar Flare selected"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+If you like reading, here are all of the new cards:
+
+- PLANETCRACKER: Deal 10 damage - 3 energy - DESTROY THIS CARD
+- BASIC MANEUVER: Deal 1 damage and block 1 damage - 1 energy
+- SHIELD GENERATOR: At the start of your turn, gain 1 shield - 2 energy - EXHAUST
+- BLIND JUMP: Draw 4 cards and discard 2 random cards - 1 energy
+- JAM SIGNALS: Force the enemy to change their intent - 1 energy
+- SOLAR FLARE: Deal 1 damage. This card's damage increases by 1 every time it is played - 1 energy
+- BLOOD FOR PLASMA: Lose 1 HP and gain 2 energy - 0 energy
+- TACTICAL MANEUVER: Gain 1 energy and draw 1 card - 0 energy - EXHAUST
+- SHIELDBREAKER: Remove all enemy shields and deal 2 damage - 1 energy
+- LVL THREE: Deal 3 damage and restore 3 energy if your hand size is divisible by 3 - 3 energy
+- FULL HOUSE: Draw cards until you have 6 in your hand - 1 energy
+- CORROSIVE SHOT: Apply 2 corrosion - 1 energy
+- MELT: Whenever enemy takes damage, apply 1 corrosion - 4 energy
+- FULLY LOADED: Start next level with max lasers, max super ammo and a shield - 3 energy - EXHAUST
+- ENERGY SIPHON: Deal 3 x 1 damage, gain HP equal to unblocked damage - 3 energy - EXHAUST
+- SETUP: Select a card and put it on top of your draw pile - 1 energy
+- ACID SHOT: Deal 1 damage, if enemy has corrosion deal 1 more - 1 energy
+- CATALYZE: Double enemy's corrosion level - 3 energy
+- FLURRY: Deal damage equal to the number of attacks played this turn (current 0) - 1 energy
+
+## v1.6.5 - Snakes on a spaceship
+
+_March 23, 2026_
+
+I'll admit, this one wasn't planned. I made a build from a wrong git branch and included snakes with some bug fixes. I hope you don't mind. And to be fair, every decent shmup needs a snake enemy.
+
+<Image
+  src="./img/devlog-1.6.5.png"
+  alt="Two segmented green and purple snake enemies approaching the player ship"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+I'm really happy how smooth their movement is, considering how simple is the code. Try it out yourself and let me know what you think. Snakes will start showing up from the level 5 upwards.
+
+## v1.6.6 - Minor balance update
+
+_March 27, 2026_
+
+Based on the player feedback I tweaked the following:
+
+- More HP pickups on later levels
+- More Energy Orbs on later levels
+- Card probabilities are slightly tweaked
+
+And I hope I finally solved FPS issues for good!
+
+## v1.7.0 - Inspect (de)buffs, more cards and firepower
+
+_March 31, 2026_
+
+<Image
+  src="./img/devlog-1.7.png"
+  alt="Close-up of the Behemoth II boss and its status effect descriptions"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+This is mostly a balance patch, but I'm genuinely excited about it. I've focused on addressing the main pain points to make the game more fun.
+
+The later shmup levels were quite difficult, and HP was hard to come by. You should now be better equipped to push through them.
+
+**Main changes:**
+
+**Three new cards**
+
+- **Triage** (now in the starting deck) – Draw 3 cards, discard 1 card
+- **Bulwark** – Gain 3 shield, discard 1 card
+- **Nanobots** – Heal 1 HP for the next 3 turns
+
+**New (de)buff UI**
+
+I revamped the (de)buff UI and added inspection tooltips for both your ship and the boss. Press UP and DOWN to select yourself or the boss.
+
+**More firepower**
+
+- Lasers now scale 1, 2, 3, 5, 7 (instead of 1, 2, 3, 4, 5)
+- Missiles fire rate can be upgraded five times and deal slightly more damage
+
+<Image
+  src="./img/inspect-boss-effects.png"
+  alt="Behemoth II boss fight with the status effect descriptions open"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+**Balance tweaks**
+
+- Balanced card costs and values
+- Made later levels itsy-bitsy easier
+- Added more HP and Energy pickups in later levels
+- Improved boss fight tutorial (now continues into the next level)
+- Deck thinning and discard mechanics are more prominent (card removal now removes two cards: attack and shield)
+- Nerfed points for skipping upgrades from 10k to 5k per level. I won't reset high scores yet, until we see the impact of other changes
+- Bug fixes
+
+Kudos to my friends BER and MLS, who scored more than a million points each. But please dethrone them :)
+
+Hope you like the changes!
+
+P.S. I promise I'll start working on boss scaling now!
+
+## v1.8.0 - New bosses, cards and boss scaling
+
+_April 29, 2026_
+
+<Image
+  src="./img/devlog-1.8.png"
+  alt="Two boss ships with the player ship below"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+Thank you for playing - it has been a joy to make these updates! This one is quite substantial, although it might not seem like it. Let's go through the new stuff:
+
+**Boss Scaling**
+
+Some bosses were quite hard if you encountered them after the first level, but not so much later in the game. The only scaling mechanic was them getting more health.
+
+Now each boss scales with level progression. There are three difficulty levels for each boss (playtesting took forever), and they get progressively harder. Boss difficulty increases after the sixth and the twelfth level. They also get less health now - 2 HP per level instead of 4.
+
+Also, each boss's moves got reworked. I cleaned up some that felt too complicated and added a couple of gimmicks for you to explore. I really feel this makes it more fun to play.
+
+There will probably be more tweaks, so if you encounter any issues or have suggestions, please leave a comment.
+
+**New Bosses**
+
+- **Oxide**: If you love corrosion builds, prepare to meet your match. Oxide is partially immune to it and uses corrosion for its own attacks.
+- **Red Anvil**: Slow but deadly, Anvil uses piercing attacks to shake your world.
+
+<Image
+  src="./img/two-new-bosses.png"
+  alt="Pixel-art sprites of the two new bosses, Oxide and Red Anvil"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+**New Cards**
+
+- **PURGE**: Remove all negative status effects and draw 1 card
+- **DRAIN BOLT**: Deal 1 damage, gain HP equal to unblocked damage
+- **PHASE DRIFT**: Evade the next instance of damage
+
+**Tweaks and Bug Fixes**
+
+I made a lot of tweaks - balancing cards, tuning the shmup level generator, performance improvements, and small fixes across the board. More is in the works, so stay tuned!
+
+P.S. High scores are reset, so make sure to grab your place on the leaderboard.
+
+## v1.8.1 - Performance and Teasers patch
+
+_May 14, 2026_
+
+BIG NEWS!
+
+SpaceDeck X is going to be released on a physical arcade cabinet thanks to [The Amsterdam Indie Arcade](https://www.instagram.com/the.amsterdam.indie.arcade)!
+
+<Image
+  src="./img/arcade-launch-poster.jpg"
+  alt="Blast Galaxy poster announcing the June 14 arcade launch"
+  size="wide"
+  loading="lazy"
+/>
+
+The release party is on the 14th at [Blast Galaxy](https://maps.app.goo.gl/MbV4ezeDboPa6zXG8) arcade. SpaceDeck will be released on one cabinet and Solis, another indie game from Amsterdam, on the other. If you are around, come and compete in the hi-score tournament!
+
+Back to the changelog:
+
+- FPS drops are no more!!!
+- Missiles can be upgraded three times instead of five
+- HP pickups have a spawn cooldown of five seconds (to avoid all of them spawning instantly at the start of the level)
+- Added letterbox background
+- Gameplay tips are now shown when transitioning between levels
+- A couple of small fixes
+
+**Optimization**
+
+I know I said multiple times that FPS drops are fixed, but this time I honestly think they are gone for good. After doing every optimization I could think of, the problem turned out to be a [bug in Kaplay](https://github.com/kaplayjs/kaplay/pull/1074). In short, collision detection events were added every time the scene changed. Luckily, the Kaplay devs found the issue and fixed it!
+
+**Stay tuned**
+
+You can expect a small balance patch soon, mostly tweaking some cards, after I'm done with the arcade cabinet changes. There is also something new in the making. Here is the teaser:
+
+<Image
+  src="./img/ship-selection.png"
+  alt="Ship selection screen with the Deck Fighter selected"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+## v1.9.0 - SpaceDeck X hits the arcade
+
+_June 15, 2026_
+
+<Image
+  src="./img/arcade-launch-cover.jpg"
+  alt="Two views of SpaceDeck running on the arcade cabinet, including a player at the controls"
+  size="wide"
+  loading="lazy"
+/>
+
+Hello again, version 1.9.0 is here!
+
+I was super busy preparing the game for the arcade machine - SpaceDeck X is available on a physical arcade cabinet in [Blast Galaxy](https://maps.app.goo.gl/frVpvwa87THAz5ur6) in Amsterdam!
+
+I'm also actively working on releasing a Steam page and a lot of future development will be targeted towards that. If you're eager to hear about it when it gets released, subscribe [here](https://spacedeck.muffinman.io/).
+
+A lot of changes were carried over to this version as well, most notably:
+
+- Balance updates - the game is a bit harder now, 1.8 was a bit too easy
+- New music! Big thanks to my friend who composed and recorded it!
+- New cards
+- Deck panel in boss fights (press TAB to show it)
+- Reworked tutorial
+- New backgrounds
+- Lots of visual details and tweaks
+
+<Image
+  src="./img/arcade-cabinet.jpg"
+  alt="SpaceDeck running on an arcade cabinet at Blast Galaxy"
+  size="wide"
+  loading="lazy"
+/>
+
+Hi-scores are reset again because of the difficulty changes. But the plan is to have monthly leaderboards instead.
+
+Again, thanks for playing and have fun!
+
+## v1.9.1 - Nerfed heal cards
+
+_July 5, 2026_
+
+Super short update - heal cards are nerfed, they were way too powerful. Instead of exhausting, they are all being destroyed after use. The only exception is **DRAIN BOLT** which now exhausts after being used. The full version of the game will have more upgrades and the rarity system to balance it better.
+
+Cheers!
+
+## July Devlog - upgrades, backgrounds, and more
+
+_July 23, 2026_
+
+<Image
+  src="./img/july-upgrades-cover.png"
+  alt="Upgrade selection showing five upgrades"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+I moved the devlog to [my blog](https://muffinman.io/blog/spacedeck-x-july-devlog/).
+
+July brings a bunch of updates - a new upgrades system, nicer visuals with backgrounds and shadows, redesigned UI and more.
+
+<a className="full" href="https://muffinman.io/blog/spacedeck-x-july-devlog/">
+  <Image
+    src="./img/july-boss-fight.png"
+    alt="Boss fight with the upgrade and deck panels open"
+    size="wide"
+    className="pixel-art"
+    loading="lazy"
+  />
+</a>
+
+## Preparing for the Steam page release
+
+_October 2, 2026_
+
+Long time no see! I've been busy, I've added a lot of stuff, like **a lot**. New cards, 30ish upgrades, bosses, a huge amount of visual polish and juice… It is a long list and they say “show, don't tell” so I urge you to try the new build!
+
+<Image
+  src="./img/limited-demo-gameplay.png"
+  alt="SpaceDeck demo gameplay with the deck, upgrades, and score visible"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+Be aware that it is a limited demo, only three levels and around 25% cards and upgrades are not available. That is because I'm going to publish a Steam page soon (as soon as I make the trailer).
+
+<Image
+  src="./img/opening-cutscene.png"
+  alt="Opening cutscene with the pilot and dog playing fetch in a spaceship"
+  size="wide"
+  className="pixel-art"
+  loading="lazy"
+/>
+
+I really hope you'll like the updates! If you do, [subscribe here](https://spacedeck.muffinman.io/) to hear when the Steam page is up
+
+## Steam Page is live!
+
+_November 19, 2026_
+
+[Wishlist SpaceDeck on Steam](https://store.steampowered.com/app/4755570/SpaceDeck/)
+
+<a href="https://store.steampowered.com/app/4755570/SpaceDeck/">
+  <Image
+    src="./img/steam-key-art.png"
+    alt="SpaceDeck key art with a pilot and a dog floating inside a ship"
+    size="wide"
+    className="pixel-art"
+    loading="lazy"
+  />
+</a>
+
+Finally the Steam page is up! After a year, I'm really close to releasing a full game. It has been an amazing experience. It grew from me playing with a random gamedev library I found to actually releasing on steam.
+
+Please take a look and wishlist, as it really help a small game like this get noticed on Steam.
+
+Cheers and thank you!
